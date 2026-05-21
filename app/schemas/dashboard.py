@@ -1,0 +1,2 @@
+class DashboardMetric(dict):
+    pass
